@@ -1,0 +1,14 @@
+body {
+  font-family: Arial;
+  background-color: lightblue;
+  margin: 20px;
+}
+
+h1 {
+  color: darkred;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
